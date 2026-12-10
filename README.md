@@ -1,6 +1,6 @@
 # Big Fat Fish（大肥魚）3D Model
 
-![大肥魚の 3D モデル（正面寄り・横・後ろ）](preview.png)
+![大肥魚の 3D モデル（T ポーズ。正面寄り・横・後ろ）](preview.png)
 
 大肥魚のちびキャラの 3D モデルです。テクスチャ・リグ・アニメーション 7 種類が入った glTF（`.glb`）1 ファイルです。
 
@@ -11,7 +11,7 @@ A chibi 3D model of Big Fat Fish (大肥魚). One glTF binary with textures, a r
 | ファイル | 内容 |
 | --- | --- |
 | `big-fat-fish.glb` | モデル本体（glTF 2.0 バイナリ） |
-| `preview.png` | プレビュー画像（Blender の Workbench で描画） |
+| `preview.png` | プレビュー画像（T ポーズ。Blender の Workbench で描画） |
 | `LICENSE` | ライセンスの全文（CC BY-NC-SA 4.0） |
 
 ## 仕様
@@ -19,7 +19,7 @@ A chibi 3D model of Big Fat Fish (大肥魚). One glTF binary with textures, a r
 | 項目 | 値 |
 | --- | --- |
 | 形式 | glTF 2.0（`.glb`）。必須の拡張なし |
-| ポリゴン | 167,494 三角形・99,113 頂点（スキンメッシュ 1 つ） |
+| ポリゴン | 168,917 三角形・100,118 頂点（スキンメッシュ 1 つ） |
 | マテリアル | 2 つ（`body`・`tail`）。ベースカラーのテクスチャだけ（4096×4096 と 1024×1024、JPEG） |
 | ボーン | 120 本 |
 | 大きさ | 高さ 1（足元が原点） |
@@ -68,7 +68,7 @@ Blender 5.1 の glTF インポーターで読み込めることを確かめて�
 
 A chibi 3D model of Big Fat Fish (大肥魚) as a single glTF 2.0 binary, `big-fat-fish.glb`, with no required extensions.
 
-- **Mesh**: 167,494 triangles and 99,113 vertices in one skinned mesh.
+- **Mesh**: 168,917 triangles and 100,118 vertices in one skinned mesh.
 - **Materials**: `body` and `tail`, base color textures only (4096² and 1024² JPEG).
 - **Rig**: 120 bones.
 - **Size and orientation**: 1 unit tall with the feet at the origin; +Y is up and +X is forward.
