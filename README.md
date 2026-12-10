@@ -3,9 +3,8 @@
 ![大肥魚の 3D モデル（正面寄り・横・後ろ）](preview.png)
 
 大肥魚のちびキャラの 3D モデルです。テクスチャ・リグ・アニメーション 7 種類が入った glTF（`.glb`）1 ファイルです。
-ブラウザゲーム「大肥魚のプレゼント配り」で使っているモデルを、ほかのツールでも開けるよう、ゲーム用の圧縮をほどいて書き出しました。
 
-A chibi 3D model of Big Fat Fish (大肥魚). One glTF binary with textures, a rig and 7 animations. It is the model from the browser game "Big Fat Fish's Present Delivery", exported without the game's mesh compression so that common tools can open it. [English summary below.](#english)
+A chibi 3D model of Big Fat Fish (大肥魚). One glTF binary with textures, a rig and 7 animations. [English summary below.](#english)
 
 ## ファイル
 
@@ -28,8 +27,6 @@ A chibi 3D model of Big Fat Fish (大肥魚). One glTF binary with textures, a r
 | 表情 | 表情のシェイプキー（ブレンドシェイプ）はありません。目は開いた形だけです |
 
 Blender 5.1 の glTF インポーターで読み込めることを確かめています。
-
-ゲームでのまばたき・輪郭線・トゥーン調の陰影は、ゲーム側のシェーダーで付けているので、このモデルには入っていません。
 
 ## アニメーション
 
